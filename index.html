@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Francis Andrei M. Anciado — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <!-- Home: back uses history to be consistent -->
+      <a class="back-btn" href="#" onclick="history.back(); return false;" aria-label="Back">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M15 6L9 12l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Back</span>
+      </a>
+
+      <h1 class="site-title">Francis Andrei M. Anciado</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="project-card hero" aria-labelledby="hero">
+      <div>
+        <p class="role">Web Developer Intern — Target Role</p>
+        <h2 id="hero" class="name">Francis Andrei M. Anciado</h2>
+        <p class="tagline">"Do it Tired, Do it Scared, Do it now or never."</p>
+
+        <div class="cta-row">
+          <a href="html/projects.html" class="btn primary" aria-label="View Projects">View Projects</a>
+          <a href="html/about.html" class="btn ghost" aria-label="About">About Me</a>
+          <!-- Resume now downloads local file. Place resume.pdf at project root. -->
+          <a href="resume.pdf" class="btn ghost" download aria-label="Download Resume">Download Resume</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© Francis Andrei M. Anciado — Web Developer Intern</small>
+    </div>
+  </footer>
+
+</body>
+</html>
